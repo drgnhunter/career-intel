@@ -1,1 +1,1 @@
-.\venv\Scripts\Activate.ps1
+CareerIntel AI is an AI-powered job market intelligence platform that discovers and analyses IT job vacancies, identifies in-demand skills, compares candidate CVs against job requirements, and generates personalised skill-gap insights and career development recommendations. Built with React, Django, MySQL, and Azure AI Foundry.
