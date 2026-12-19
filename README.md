@@ -1,2 +1,1 @@
-# career-intel
-
+.\venv\Scripts\Activate.ps1
